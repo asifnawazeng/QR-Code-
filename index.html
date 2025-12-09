@@ -1,0 +1,86 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR CODE</title>
+    <link rel="shortcut icon" href="./image/favicon.png" type="image/x-icon">
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+        }
+
+        body{
+            background-color: rgb(247, 236, 224);
+            box-sizing: border-box;
+        }
+
+        .container{
+            width: 60%;
+            box-sizing: border-box;
+            background-color: rgb(250, 252, 251);
+            border: 1px solid black;
+            margin: auto;
+            box-shadow: 3px 2px  10px  red;
+            border-radius: 4px;
+            margin-top: 10px;
+            height: 100vh;
+        }
+       .cart{
+        width: 100%;
+        margin: auto;
+        height: 100%;
+        margin-top: 10px;
+       }
+
+       .cart-item{
+        width: 100%;
+        height: 50%;
+        border-radius: 10px;
+       }
+
+
+       .cart-item-logo{
+        width: 80%;
+        object-fit: contain;
+        margin: auto;
+        border: 1px solid black;
+        border-radius: 10px;
+        box-sizing: border-box;
+        
+       }
+       .cart-item-logo img{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+       }
+       .cart-item-para{
+        width: 80%;
+        margin: auto;
+        box-sizing: border-box;
+        padding: 10px 5px;
+        text-align: center;
+        margin-top: 20px;
+       }
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- cart -->
+      <div class="cart">
+          <div class="cart-item" id="ima">
+            <div class="cart-item-logo">
+               <img src="./image/image-qr-code.png" alt="">
+            </div>
+          </div>
+          <div class="cart-item">
+            <div class="cart-item-para">
+                <p style="font-size: 20px; font-weight: bold;">Improving your front-end skills by building projects</p>
+                <p>Scan the QR code to visite the front-end Mantor and take your coding skills to the next level</p>
+            </div>
+          </div>
+      </div>
+    </div>
+</body>
+</html>
